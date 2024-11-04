@@ -52,6 +52,11 @@ img {
 
 .no-embed-border {
   --embed-border-left: 0px solid black !important;
+  --embed-border-start: 0px solid black !important;
+}
+
+.no-embed-title .embed-title.markdown-embed-title {
+  display: none;
 }
 
 /* .markdown-preview-view */
